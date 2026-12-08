@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "review-reply-assistant"
+version = "0.1.0"
+description = "Classify customer reviews, draft replies, raise negative-review alerts and export batch reports. Zero dependencies."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.11"
+authors = [{ name = "review-reply-assistant contributors" }]
+keywords = ["reviews", "customer-service", "sentiment", "ecommerce", "local-business"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Topic :: Office/Business",
+]
+
+[project.optional-dependencies]
+dev = []
+
+[tool.setuptools.packages.find]
+where = ["src"]
